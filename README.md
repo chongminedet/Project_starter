@@ -1,6 +1,8 @@
 # Project Starter Skills
 
-Four OpenCode skills that carry a project from a raw idea to a clean GitHub repo. Each skill does one job, stops when it is done, and names the next skill for you to run.
+Four skills that carry a project from a raw idea to a clean GitHub repo. Each skill does one job, stops when it is done, and names the next skill for you to run.
+
+These files follow the [Agent Skills](https://agentskills.io) open standard: Markdown with a small frontmatter header (`name` and `description`). The format was originally developed by Anthropic and is now used across many AI tools. Nothing inside the files needs editing, and any AI that can read a file can follow them.
 
 ## The pipeline
 
@@ -15,7 +17,28 @@ Start with step 1 for the full picture, or step 2 if you want the shortest path 
 
 ## Install
 
-Copy the four files into your OpenCode global skills folder, renaming each one to its skill name. The skills refer to each other by these names, so the rename matters.
+Pick your tool. The skill names in the pipeline table are the names the files use to find each other, so name them the same way when you install.
+
+### Any chatbot (ChatGPT, Gemini, Claude, and the rest)
+
+No install. Start a new chat, paste the contents of `project-starter-first-flow.md`, and say "follow this skill." When the skill names the next step, paste that file too.
+
+### Claude Code
+
+Claude Code reads the standard folder form: one folder per skill with a `SKILL.md` inside.
+
+| Create this folder | Save this repo file inside it as |
+| --- | --- |
+| `~/.claude/skills/project-starter-v1/` | `SKILL.md` (from `project-starter-first-flow.md`) |
+| `~/.claude/skills/project-starter-construct/` | `SKILL.md` (from `project-construct-second_flow.md`) |
+| `~/.claude/skills/project-build/` | `SKILL.md` (from `project-build.md`) |
+| `~/.claude/skills/project-middle/` | `SKILL.md` (from `project-commit.md`) |
+
+Use `.claude/skills/` inside a repository instead of `~/.claude/skills/` to limit the skills to one project. Load a skill with `/project-starter-v1`, or just describe your idea and Claude loads it when the description matches.
+
+### OpenCode
+
+Copy the four files into your OpenCode global skills folder, renaming each one to its skill name:
 
 | From this repo | Save as |
 | --- | --- |
@@ -29,11 +52,9 @@ Target folder:
 - Windows: `%USERPROFILE%\.config\opencode\skills\`
 - Linux and macOS: `~/.config/opencode/skills/`
 
-A skill's ID comes from its file name. The frontmatter `name` is only the display label.
+A skill's ID comes from its file name in OpenCode, which is why the rename matters.
 
-### Alternative: point OpenCode at a clone
-
-Clone this repo anywhere, then add it as a skill source:
+Alternative: clone this repo anywhere and add it as a skill source:
 
 ```jsonc
 // opencode.jsonc
@@ -45,9 +66,15 @@ Clone this repo anywhere, then add it as a skill source:
 
 With this method the IDs are the repo file names (`project-starter-first-flow`, `project-construct-second_flow`, `project-build`, `project-commit`), so two of the cross-references between skills will not match exactly. OpenCode still surfaces them by description, but the renamed copy install above is the clean path.
 
+### Other agents
+
+Any tool that reads the Agent Skills format works the same way as Claude Code: find your tool's skills folder, give each skill its own folder with a `SKILL.md` inside, and use the skill names from the pipeline table as the folder names. Check your tool's documentation for the exact path.
+
+Tools that only read project instruction files, such as `AGENTS.md` or editor rules, do not auto-discover skills, but they still work with the paste method above.
+
 ## Use
 
-Open a chat in OpenCode and describe your idea, or load a skill directly by mentioning it, for example `@project-starter-v1`. The skill asks its questions, researches the current market and prices, and hands you a brief to keep. When the brief is ready it points you to the next skill in the pipeline.
+Open a chat with your AI tool and describe your idea, or load a skill directly by name. The skill asks its questions, researches the current market and prices, and hands you a brief to keep. When the brief is ready it points you to the next skill in the pipeline.
 
 ## House rules shared by all four skills
 
