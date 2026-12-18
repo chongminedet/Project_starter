@@ -1,6 +1,6 @@
 ---
 name: project-middle
-description: Use when my project is built and I want to commit or push to GitHub. Sorts every file into push or keep private, hides agent reports and secrets, and checks before pushing.
+description: Use whenever a project or part of one is ready for git: commit, push, upload, publish, or share my project to GitHub or any remote, prepare the repo for other people, clean up before pushing, or the build is done. Sorts every file into push or keep private, hides agent reports and secrets, and checks before pushing.
 ---
 
 # Project Middle (Ready to Push)

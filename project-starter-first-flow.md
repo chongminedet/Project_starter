@@ -1,6 +1,6 @@
 ---
 name: project-starter-v1
-description: Full planning brief whenever I want to build, start, launch, or create a new project, app, website, automation, hardware build, or venture, or share a project idea. Covers market and competitors, 10x edge, mechanics, pitfalls, languages, build and publish options, architecture, PC checks, dependencies, costs, effort, scaling, folders, and after-launch. Plans only, never starts building.
+description: Full planning brief for any new idea or project. Use when I have an idea, want to plan or validate something, ask what it would take to build this or should I build this, or want to build, start, launch, or create a project, app, website, automation, hardware build, or venture. Covers market and competitors, 10x edge, mechanics, pitfalls, languages, build and publish options, architecture, PC checks, dependencies, costs, effort, scaling, folders, and after-launch. Use this for the complete picture. Plans only, never starts building.
 ---
 
 # Project Starter v1 (Full)

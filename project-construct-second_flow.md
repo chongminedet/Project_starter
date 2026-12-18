@@ -1,6 +1,6 @@
 ---
 name: project-starter-construct
-description: Lean planning brief for a new project idea: the bare minimum I need to get an app shipped. Plans only, never starts building.
+description: Lean planning brief when I want the shortest path from any idea to a working version. Use when I say let's keep it simple, just get me started, give me the minimum plan, plan this fast, or want to build anything without the full research. Produces MVP scope in and out, stack, install list, folder tree, and task list in build order. Use instead of project-starter-v1 when speed matters. Plans only, never starts building.
 ---
 
 # Project Starter Construct (Lean)

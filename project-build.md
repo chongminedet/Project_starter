@@ -1,6 +1,6 @@
 ---
 name: project-build
-description: Use when a project-starter brief exists and I am ready to build the MVP. Executes the task list end to end, logs every install, commits locally at checkpoints, and reviews everything built before we push.
+description: Use whenever I want to build, code, implement, or continue a project: let's build it, start coding, make the MVP, execute this plan or brief or task list, resume or continue building, or a project-starter brief exists and I am ready to build. Walks the task list end to end, logs every install, commits locally at checkpoints, and reviews everything built before we push.
 ---
 
 # Project Build (Execute the Brief)
